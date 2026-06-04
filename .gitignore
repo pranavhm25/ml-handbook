@@ -1,0 +1,14 @@
+# Exclude Python compiled byte code
+__pycache__/
+*.pyc
+
+# Exclude heavy machine learning model weights & serialized binaries
+*.pkl
+*.joblib
+*.onnx
+*.h5
+*.safetensors
+
+# Exclude local system environment configurations
+.env
+.DS_Store
